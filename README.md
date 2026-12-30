@@ -1,3 +1,5 @@
+<div align="center">
+<pre>
                                           , ::,;i!|!i|/v:::,;vv//+;     !x;    ,vxv|Xxxx|iii;i:       :          +///,i+xXox/v!;,; ;;
                                            :    :!!v|Xx++i!++               ,vvoOoOOoo0O0OXXO0Oo|+             /Oovvm0o|x/i:;;::+!!i
                                            ;+    . ;i+/|viviivv         ,/OOZo|+i..:;i;;!!++iiv+||OZ|i       +OO|X||/+oi;.,::.  :;
@@ -59,6 +61,8 @@
                                                                                  '    ||    '
                                                                                       ||
                                                                                       ||
+</pre>
+</div>
 
 > *"Scrapcode, also spelled scrap code and scrap-code, and known as the Lingua Diabolis among the Adeptus Mechanicus, is a type of computer virus that has been infested with Warp energy and is capable of infecting all forms of electronic machinery and warping them in unnatural ways through the use of Chaos energy."*
 
