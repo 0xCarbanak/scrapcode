@@ -1,4 +1,64 @@
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/78d434db-1092-4e06-99a6-862e814c45d4" />
+                                          , ::,;i!|!i|/v:::,;vv//+;     !x;    ,vxv|Xxxx|iii;i:       :          +///,i+xXox/v!;,; ;;
+                                           :    :!!v|Xx++i!++               ,vvoOoOOoo0O0OXXO0Oo|+             /Oovvm0o|x/i:;;::+!!i
+                                           ;+    . ;i+/|viviivv         ,/OOZo|+i..:;i;;!!++iiv+||OZ|i       +OO|X||/+oi;.,::.  :;
+                                            !+..  ;;.,:!v|/+i+v|+:    +oo/v;i, ,      o|/     ,:;ii;+XOX!   |X|+v/xox/xv .,   :;;
+                                             ;;.,.   ..+!++/v/+iv+!:/xXxv;,  |o0+:+; +O!i;   :|+i. :!+++oXvX|||vxX/+.. .    .;;
+                                               : .     .;:.!!!++ii/|+;v;  !+i/+vxxvvv!/i /|/x/:.!     :i+i|x//v+!,   ,,     !
+                                                !,        ::,;vi/X|!ii|x!i! ,,,::|xmkkBm|/v+i:..;!: vx+,,i++X|;     .,     i,
+                                                :          .!!,!/ivi.,vi!  ;  v0##BZ@@%|mkkwwmX/!:ivi ;:  ;+!++            ,
+                                                              ;v+v;  i  ;;!!XB@%B#@@@@%|m%%##B#Bm|: . !     !i+|,
+                                                          ;  !/i+,+.,i;+:;+Zm#BkB@%@@@B|m#BB##%%%w|;..!/; ;+ ;+iv.  ,
+                                                   ,!vxX|/: ;vii,|x| ! !;+xZkB#B#@%%#mw|0wkwwkkBB#X| .,!/|/v, :+v+  +oov!
+                                             !|XooOOXX/+v+/i/ii:  !i +!x  /ZOZkkkB##w#%|0kwwwwkkwB/|:,:, ;+:   !++;  :+/wwm0x/X+/i,
+                                 .!;|Xx|/Xv|o00xX/+v+|v/x|/+++i      ii;//iX0O0BBB#kB#B|okkkkkBBB#//..:; !     .!v+/|X|x/OoxZwwOZmm00oO|+i:
+                           +|XxXoO|X|vvxvv|v|x|ovv  voiv/vii!!i   !v; :i!;;+XoOk###kBBk|OkB#%%%%%#o! ;/! ;/!    !iv;/v|/v/XOo+/x!|//|XoZmmZOZZXx+!
+                          +v+!,:;::.,. ,:,,   ,:;+/|xv!!;;!;!!i||xx!  ,  :;iiom#%#BBBBm|0m0moXo0mkk+       +|x  Oo/!|//+i!v++v/|O/i!;!:!ii+++/x||||v,
+                                  , !!i;:,!//:,,  ... ...  !+;;;i+|X+;!     :0Z\___..mo|ooo.----.:vx   .. !+!:  |vv ,,.,!v.         +|/ii;:
+                                            |i:!;..,,...   ,+;i    !v :!;i++!X/( @ )!iv|Xm0      !;0:  i: +    ,|+i    .:,. ..:!;,,:
+                                                 .!ii;:;    !;i    !x;  ;....mO'---'i+O|xmO'    '|/mv     +.   i++!    !;ii;;:
+                                                       ;;    i;i |xX++; :   ;Zkm0OOO0O/\i/OBwkZ0mmkwi    .!x|,,/+v    ::
+                                                             ;:;:i///||/+   ;/mkwmmO+/  \+ 00XO//oZo .;++!:;; /;i!     :
+                                                    :         ::i;     x+ !i  :;v||ii'  'v|mkmo0x+;, ,ii    .vvv;      vo;
+                                                   |x      ;+, :;+;    Ovi,i+i!!!|i+! :;vkmkkZx.vx,   !v   ;x+|,  +;   ,/O+
+                                                  o0    !|x|v/; ;:i+.:Ox|+;:;;i!v;; :i!/|mwwwmx O+.,:!+v+ /v!vi :v/++i!+/iox
+                                                 oo| ixXx/x0m/   :ii/i:+:   .i: ,  i!i!MNMNMN0|+0i      vX/+i, :|XXxx|Xox/v/x
+                                               :o||xoX|xxi|!      ,!iv/+     :i:; |:|:||W|W|W|xO0v   ;|X|+vi   .:i//|/+||+v;io
+                                               XO||X|xX|+    ..     ,iv/xvi  ++: ,;!i!iUuUuUuX0ki ;ivx/+i!     .,, ,!Xoxx||xi/|:
+                                             :0o|/|oxv;    .::,       .;+v/|v:::  !i,:!!xwmZmBk/;i+!!!v;      ,,     ;+ooXvv!!ixi
+                                            !0Xxx|v;   .:.,i:            .::ii!v+! :++++XZmmov;              ,,i!;. ,, .!/X0|/vvxx!
+                                           0OXxx/!, ..:!+;:::/x/vi,           .,                         :+/v|v+:,,,;i,   .vxO|+!/xo,
+                                          /ox|X+, .,,; ;!!!,            +v.    ;;                    !           ,,,::,:,,   ,|ox+xO;
+                                         |O/|+  ..:,,                    |0+:  XXv; ;!!+ !v+vi!:   ;xi               ..:,,.   . !!+Xxi/.
+                                        x||+, ,!:,                        /0oOx//;;;ZkoxXwo|/+//!vOo;                      .,,    :,;X0+
+                                      .Oo;,:,,                             !;iv|v+:;vZm/;+:;!;ixxmo;                            ,.,,,!/X|,
+                                     vo!,                                  /iv+||XO+!:iX!:,,;i!/i!!                                   .!!|:
+                                    !/                                      !i!X||||+:0X:!:ii;;,:vi                                      ;+
+                                                                             ;+x+/v+i;!/ivv++v!!i+
+                                                                              !vvii!!i!Ov++iv;:i!
+                                                                              ,++vv+;!!!:++ii+!:
+                                                                                  vv/!/+;!!+v+
+                                                                                iX/;!;!!;;;v+;
+                                                                                 !+v+;:i:,:+;
+                                                                                  i+i;,:,i!
+                                                                                   ;i;/i,!
+                                                                                     ;;;i+
+                                                                                      ;vv
+                                                                                      .+:
+
+      ########            ########+         +########               +#+             ########+           +########          #######           ########+           #########@
+   +#@#     +@          +@#     +@           @@     #@#            #@#@             #@+     @@         @@+     #+        +@@     +@#          @#    +@@          +@#      +
+    +@@##+++            #@+                  @@+++++@@+           #@  @@            #@#  +++@@         @@                #@+      @@          @#     #@           @@+#+#
+       +++##@@          #@+                  @@+++#@@            #@@###@@           #@#+++++           @@                #@+      @@          @#     #@          +@#
+    ##      #@+         +@#     +#           @@     @@          #@      @@          +@+                @@+     #+        +@@     +@#          @#    +@@           @#      #
+    #########             ######+           +##      ##+        +#       +#         ###                 +######            #######           ########+           #########@+
+
+                                                                                 ()   ()   ()
+           -------------------------------------------------------------         ||   ||   ||         -------------------------------------------------------------
+                                                                                 ||   ||   ||
+                                                                                 ||   ||   ||
+                                                                                 '    ||    '
+                                                                                      ||
+                                                                                      ||
 
 > *"Scrapcode, also spelled scrap code and scrap-code, and known as the Lingua Diabolis among the Adeptus Mechanicus, is a type of computer virus that has been infested with Warp energy and is capable of infecting all forms of electronic machinery and warping them in unnatural ways through the use of Chaos energy."*
 
