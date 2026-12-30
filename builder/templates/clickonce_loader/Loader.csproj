@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <AssemblyName>Microsoft.Office.Update</AssemblyName>
+    <RootNamespace>Microsoft.Office.Update</RootNamespace>
+    <Company>Microsoft Corporation</Company>
+    <Product>Microsoft Office Update</Product>
+    <Description>Microsoft Office Update Service</Description>
+    <Copyright>© Microsoft Corporation. All rights reserved.</Copyright>
+    <FileVersion>16.0.17928.20156</FileVersion>
+    <AssemblyVersion>16.0.0.0</AssemblyVersion>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\payload.bin" />
+  </ItemGroup>
+</Project>

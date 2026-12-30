@@ -1,0 +1,57 @@
+[package]
+name = "svcutil"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "svcutil"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+shared = { path = "../shared" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+litcrypt2 = "0.1"
+ctor = "0.2"
+# Minimal reqwest: no default features, only rustls-tls + blocking.
+# Drops http2, gzip, brotli, zstd, cookies — all unnecessary for a stage-1 beacon.
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "blocking"] }
+rand = { version = "0.8", default-features = false, features = ["std", "std_rng"] }
+uuid = { version = "1", default-features = false, features = ["v4"] }
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+# BOF loader is in commands/bof.rs (custom implementation, no nightly needed)
+
+# Windows-only deps for the implant
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_System_Threading",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_SystemInformation",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Registry",
+    "Win32_System_WindowsProgramming",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_Networking_WinSock",
+    "Win32_System_Memory",
+    "Win32_System_Kernel",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Environment",
+    "Win32_System_SystemServices",
+] }
+ntapi = "0.4"
+
+[features]
+default = []
+noevasion = []
+spawnto = []
+
+[profile.release]
+opt-level = "s"       # optimize for size (different opt profile breaks sig)
+lto = "thin"          # thin LTO — different codegen than fat LTO
+strip = true          # strip symbols
+codegen-units = 2     # different layout breaks byte-pattern signatures
+panic = "abort"       # no unwinding — smaller binary

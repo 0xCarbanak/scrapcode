@@ -1,0 +1,11 @@
+/target
+*.exe
+*.dll
+*.pdb
+*.key
+*.pem
+Cargo.lock
+
+# Allow ClickOnce template binary and sRDI stub
+!builder/templates/clickonce_loader.exe
+builder/templates/clickonce_loader/Resources/payload.bin

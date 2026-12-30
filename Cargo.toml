@@ -1,0 +1,13 @@
+[workspace]
+members = ["shared", "server", "implant", "builder"]
+resolver = "2"
+
+[workspace.dependencies]
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "tls13"] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+codegen-units = 1
+panic = "abort"
